@@ -1,0 +1,19 @@
+{
+  "name": "hand-cursor",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Turn your hand into a mouse: webcam hand tracking, a tested gesture state machine and a particle overlay.",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "workspaces": ["packages/*", "apps/*"],
+  "scripts": {
+    "test": "npm run test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.0",
+    "vitest": "^2.0.0"
+  }
+}

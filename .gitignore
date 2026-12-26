@@ -1,0 +1,33 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+build/
+*.tsbuildinfo
+
+# model weights, recordings and other large binaries (never commit)
+*.onnx
+*.tflite
+*.task
+*.pt
+*.mp4
+*.avi
+*.mov
+*.webm
+docs/media/raw/
+
+# environment and secrets
+.env
+.env.*
+*.local
+
+# editor and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# logs and coverage
+*.log
+coverage/
