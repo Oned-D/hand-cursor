@@ -1,0 +1,6 @@
+# Normalize line endings: repositories are LF everywhere, CI runs on Linux.
+* text=auto eol=lf
+*.png binary
+*.gif binary
+*.jpg binary
+*.onnx binary
